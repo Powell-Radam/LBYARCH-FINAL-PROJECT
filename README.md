@@ -1,4 +1,5 @@
 # LBYARCH FINAL PROJECT - DAXPY
+Submitted by: Paul Powell Radam S30D
 ## Project Overview
 This project implements DAXPY in C and x86-64 assembly language. Both will be compared with its execution time (only the kernel portion is measured) and both outputs are compared for correctness check.
 
