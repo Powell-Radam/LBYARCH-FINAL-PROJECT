@@ -66,7 +66,7 @@ Vector Size: $2^{29}$
 ![release_29](screenshots/release_29.png)
 
 ## Video Demonstration
-[[Video Demonstration]](https://youtu.be/zFvBbWybpcE)
+[Video Demonstration](https://youtu.be/zFvBbWybpcE)
 
 
 
