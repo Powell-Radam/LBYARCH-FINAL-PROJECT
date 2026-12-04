@@ -1,1 +1,5 @@
-﻿  LBYARCH FINAL PROJECT.vcxproj -> C:\Users\radam\Desktop\DLSU\Term 1 AY 2026-2027\LBYARCH\LBYARCH-FINAL-PROJECT\LBYARCH FINAL PROJECT\x64\Debug\LBYARCH FINAL PROJECT.exe
+﻿  main.c
+C:\Users\radam\Desktop\DLSU\Term 1 AY 2026-2027\LBYARCH\LBYARCH-FINAL-PROJECT\LBYARCH FINAL PROJECT\LBYARCH FINAL PROJECT\main.c(13,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\radam\Desktop\DLSU\Term 1 AY 2026-2027\LBYARCH\LBYARCH-FINAL-PROJECT\LBYARCH FINAL PROJECT\LBYARCH FINAL PROJECT\main.c(13,30): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\radam\Desktop\DLSU\Term 1 AY 2026-2027\LBYARCH\LBYARCH-FINAL-PROJECT\LBYARCH FINAL PROJECT\LBYARCH FINAL PROJECT\main.c(13,42): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  LBYARCH FINAL PROJECT.vcxproj -> C:\Users\radam\Desktop\DLSU\Term 1 AY 2026-2027\LBYARCH\LBYARCH-FINAL-PROJECT\LBYARCH FINAL PROJECT\x64\Debug\LBYARCH FINAL PROJECT.exe

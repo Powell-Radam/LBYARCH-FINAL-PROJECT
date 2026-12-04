@@ -10,7 +10,7 @@ int main() {
 	int i, s;
 	double A = 5.0;
 	
-	int size[3] = { pow(2, 20), pow(2, 24), pow(2,28)};
+	int size[3] = { pow(2, 20), pow(2, 24), pow(2,29)};
 	clock_t start, end;
 
 	for(s = 0; s < 3; s++)
@@ -63,10 +63,7 @@ int main() {
 				correct = 0;
 		}
 
-		// will not be necessary if the 3 sizes are the only possible sizes
-		int count = min(n, 10);
-
-		for (int i = 0; i < count; i++)
+		for (int i = 0; i < 10; i++)
 		{
 			printf("C: %lf", Z_c[i]);
 			printf("\n");
